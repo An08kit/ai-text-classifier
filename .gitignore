@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Models & data artifacts (optional: keep models tracked or not)
+# Uncomment if you don't want to push trained models
+# models/
+
+# OS/editor
+.DS_Store
+.vscode/
